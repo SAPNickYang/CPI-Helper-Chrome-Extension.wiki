@@ -2,7 +2,7 @@ In 2022, AI services such as those offered by OpenAI, Amazon CodeWhisperer, or m
 
 One of the key AI services offered by OpenAI is its GPT AI models , which includes a suite of AI models trained to assist with software development tasks. This includes the Code Davinci 002, Text Davinci 002, and Text Davinci 003 models, which are capable of generating code and providing explanations of code, as well as the Code Davinci Edit 001 and Text Davinci Edit 001 models, which are trained to fix errors and rewrite code.
 
-As an SAP CPI/IS integration consultant, using these AI services can greatly benefit our project delivery. The plugin I developed for the CPI Helper Chrome Extension allows you to easily leverage the OpenAI API to call these AI models and incorporate their results into your work. You only need to tick "activate" in the CPI Helper Plugins dialog, then you can open the below main window from clicking button in "Messages" window.
+As an SAP CPI/IS integration consultant, using these AI services can greatly benefit our project delivery. The plugin I developed for the CPI Helper Chrome Extension allows you to easily leverage the OpenAI API to call these AI models and incorporate their results into your work. You only need to tick "activate" in the CPI Helper Plugins dialog, then you can open the below main window from clicking button in "Messages" floating box.
 ![image](https://user-images.githubusercontent.com/13759617/206853238-0b1adf0c-b40a-4497-a1a4-cd96585a8a61.png)
 
 Below is the main screen of the plugin.
@@ -23,9 +23,12 @@ In all of these different modes, it's important to provide clear and unambiguous
 
 ## Rules of thumb
 1. It's important to provide as much clear and detailed information as possible to the model. This will help the model understand the context and requirements of the task, and produce better results. 
-2. It can be helpful to provide the first few lines of code to the model to give it hints about the language and style of the code you want it to generate.
+2. It can be helpful to provide the first few lines of code, or comments in the code, or input/output sample messages to the model to give it hints about the language and style of the code you want it to generate.
 3. It is important to think about the user's perspective and what they want to achieve with the code. This will help you provide the right instructions to the AI model, and ensure that the resulting code is useful and effective. 
 4. It's helpful to think about how a senior developer would approach the task, and provide instructions to the AI model accordingly.
 5. The above AI models may not know SAP CPI/IS proprietary Groovy APIs or specific syntax but it knows Groovy language syntax and XSLT.
 
 Overall, using AI services for software development can greatly benefit developers by increasing their productivity and allowing them to quickly and easily generate high-quality code. However, it's important to remember that **AI models are not perfect, and their output should be carefully examined and tested before being incorporated into a project**. Writing code is only part of integration flow development, there are more topics to consider at different level such as synchronous/asynchronous, error handling, integration pattern...etc. Developers should use their own judgment and expertise to evaluate the results of the AI model and ensure that they are accurate and fit the project's requirements.
+
+Disclaimer
+This plugin is developed in accordance with the OpenAI Bring Your Own Key rule. When using this plugin to call OpenAI APIs, you are solely responsible for the content you send to OpenAI. We make no representations or warranties with regard to the use of OpenAI APIs through this plugin, and I, Nick Yang, shall not be liable for any damages arising from such use. By using this plugin, you acknowledge and agree to the terms of all OpenAI policies.
