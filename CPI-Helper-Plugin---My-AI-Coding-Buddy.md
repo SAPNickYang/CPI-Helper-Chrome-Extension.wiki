@@ -2,7 +2,7 @@ In 2022, AI services such as those offered by OpenAI, Amazon CodeWhisperer, or m
 
 One of the key AI services offered by OpenAI is its GPT AI models , which includes a suite of AI models trained to assist with software development tasks. This includes the Code Davinci 002, Text Davinci 002, and Text Davinci 003 models, which are capable of generating code and providing explanations of code, as well as the Code Davinci Edit 001 and Text Davinci Edit 001 models, which are trained to fix errors and rewrite code.
 
-As a SAP CPI/IS integration developer, using these AI services can greatly benefit our project delivery. The plugin I developed for the CPI Helper Chrome Extension allows you to easily leverage the OpenAI API to call these AI models and incorporate their results into your work. You only need to tick "activate" in the CPI Helper Plugins dialog, then you can open the below main window from clicking button in "Messages" window.
+As an SAP CPI/IS integration consultant, using these AI services can greatly benefit our project delivery. The plugin I developed for the CPI Helper Chrome Extension allows you to easily leverage the OpenAI API to call these AI models and incorporate their results into your work. You only need to tick "activate" in the CPI Helper Plugins dialog, then you can open the below main window from clicking button in "Messages" window.
 ![image](https://user-images.githubusercontent.com/13759617/206853238-0b1adf0c-b40a-4497-a1a4-cd96585a8a61.png)
 
 Below is the main screen of the plugin.
