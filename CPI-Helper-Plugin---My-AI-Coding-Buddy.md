@@ -8,7 +8,7 @@ As an SAP CPI/IS integration consultant, using these AI services can greatly ben
 Below is the main screen of the plugin.
 ![image](https://user-images.githubusercontent.com/13759617/206853137-d7bd8fd3-c642-4af1-bedc-a6a9c2fde715.png)
 
-* Button "Set Key" and "Load Key" allow you to set and load your [OpenAI API key](https://beta.openai.com/account/api-keys) without having to fill it in each time you call the APIs. The key is encrypted with the AES algorithm and stored in the Chrome/Edge browser storage for added security.
+* Button "Set Key" and "Load Key" allow you to set and load your [OpenAI API key](https://beta.openai.com/docs/api-reference/authentication) without having to fill it in each time you call the APIs. The key is encrypted with the AES algorithm and stored in the Chrome/Edge browser storage for added security.
 
 * Parameter "Max Return Tokens" which determines the maximum number of tokens (i.e., words or other elements of the input text) that the model will use to generate its output. This can be useful for limiting the length of the output, for example if you only want a short code snippet or explanation. 
 
