@@ -21,7 +21,16 @@ When calling the OpenAI API, there are three main types of operations that you c
 
 In all of these different modes, it's important to provide clear and unambiguous instructions to the AI model to ensure that it produces accurate and useful results.
 
-## Rules of thumb
+## Use Cases
+Case 1. Using Code Davinci 002 and Text Davinci 003 models to generate XSLT. In this scenario, I provide input XML, output XML, mapping rules, and first line of XSLT. Both models generate workable XSLT. Don't forget to copy first line from request to response to form a complete XSLT.
+![image](https://user-images.githubusercontent.com/13759617/206893622-808838d7-d3c9-4e8c-a07b-603dfa1543bd.png)
+Case 2. Using Code Davinci 002 and Text Davinci 003 models to insert a check in the given XSLT. In this scenario, I provide input XML and ask models to insert a if check in the given XSLT.
+![image](https://user-images.githubusercontent.com/13759617/206894092-bfd91382-3636-4db7-b41f-ef5f27c658db.png)
+Case 3. Continue case 2. I give my request in Chinese and surprisingly the models gave the same response.
+![image](https://user-images.githubusercontent.com/13759617/206894429-1e972f37-3900-4191-9539-69b1feb7453a.png)
+![image](https://user-images.githubusercontent.com/13759617/206894598-7313cc92-4f49-4322-ab6f-a461dc1b435e.png)
+
+## Rules of Thumb
 1. It's important to provide as much clear and detailed information as possible to the model. This will help the model understand the context and requirements of the task, and produce better results. 
 2. It can be helpful to provide the first few lines of code, or comments in the code, or input/output sample messages to the model to give it hints about the language and style of the code you want it to generate.
 3. It is important to think about the user's perspective and what they want to achieve with the code. This will help you provide the right instructions to the AI model, and ensure that the resulting code is useful and effective. 
