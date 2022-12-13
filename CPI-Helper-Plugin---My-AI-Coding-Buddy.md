@@ -28,7 +28,6 @@ Case 2. Using Code Davinci 002 and Text Davinci 003 models to insert a check in 
 ![image](https://user-images.githubusercontent.com/13759617/206894092-bfd91382-3636-4db7-b41f-ef5f27c658db.png)
 Case 3. Continue case 2. I give my request in Chinese and surprisingly the models gave the same response.
 ![image](https://user-images.githubusercontent.com/13759617/206894429-1e972f37-3900-4191-9539-69b1feb7453a.png)
-![image](https://user-images.githubusercontent.com/13759617/206894598-7313cc92-4f49-4322-ab6f-a461dc1b435e.png)
 
 ## Rules of Thumb
 1. It's important to provide as much clear and detailed information as possible to the model. This will help the model understand the context and requirements of the task, and produce better results. 
