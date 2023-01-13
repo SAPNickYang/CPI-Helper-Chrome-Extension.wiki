@@ -34,7 +34,7 @@ Case 3. Continue case 2. I give my request in Chinese and surprisingly the model
 2. It can be helpful to provide the first few lines of code, or comments in the code, or input/output sample messages to the model to give it hints about the language and style of the code you want it to generate.
 3. It is important to think about the user's perspective and what they want to achieve with the code. This will help you provide the right instructions to the AI model, and ensure that the resulting code is useful and effective. 
 4. It's helpful to think about how a senior developer would approach the task, and provide instructions to the AI model accordingly.
-5. The above AI models may not know SAP CPI/IS proprietary Groovy APIs or specific syntax but it knows Groovy language syntax and XSLT.
+5. The above AI models may not know SAP CPI/IS proprietary Groovy APIs or specific syntax but it knows Groovy language syntax and XSLT. You could specify some common SAP Groovy classes that you want use in the script in import declaration. This will give AI models hints to use right method and parameters in the generated script.
 6. Be mindful of the maximum number of tokens allowed in your request.
 7. If the response from AI models does not align with your requirements, consider utilizing another model or rephrasing your requirements.
 8. The Code Davinci model is capable of generating code, but it is not capable of generating comments or summaries.
